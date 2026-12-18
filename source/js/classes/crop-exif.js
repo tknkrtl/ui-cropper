@@ -347,7 +347,7 @@ angular.module('uiCropper').service('cropEXIF', [function () {
             if (/^data\:/i.test(img.src)) { // Data URI
                 var arrayBuffer = base64ToArrayBuffer(img.src);
                 handleBinaryFile(arrayBuffer);
-
+                return;
             } else if (/^blob\:/i.test(img.src)) { // Object URL
                 fileReader.onload = function (e) {
                     handleBinaryFile(e.target.result);
@@ -355,6 +355,7 @@ angular.module('uiCropper').service('cropEXIF', [function () {
                 objectURLToBlob(img.src, function (blob) {
                     fileReader.readAsArrayBuffer(blob);
                 });
+                return;
             }
             var http = new XMLHttpRequest();
             http.onload = function () {
@@ -369,7 +370,7 @@ angular.module('uiCropper').service('cropEXIF', [function () {
             http.responseType = 'arraybuffer';
             try {
                 http.send(null);
-            } catch(e) {
+            } catch (e) {
             }
         } else if (window.FileReader && (img instanceof window.Blob || img instanceof window.File)) {
             fileReader.onload = function (e) {

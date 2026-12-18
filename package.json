@@ -34,10 +34,10 @@
   "description": "Image crop directive for AngularJS, square, circle and rectangle areas. Working aspect. Features like export array and more comming.",
   "main": "compile/unminified/ui-cropper.js",
   "license": "MIT",
-  "homepage": "https://myukselen.github.io/ui-cropper/",
+  "homepage": "https://github.com/tknkrtl/ui-cropper",
   "repository": {
     "type": "git",
-    "url": "https://github.com/myukselen/ui-cropper/"
+    "url": "https://github.com/tknkrtl/ui-cropper"
   },
   "scripts": {
     "build": "gulp build",

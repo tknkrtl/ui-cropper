@@ -24,7 +24,7 @@
 	}],
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/myukselen/ui-cropper/"
+		"url": "https://github.com/tknkrtl/ui-cropper"
 	},
 	"description": "Image crop directive for AngularJS, square, circle and rectangle areas. Working with aspects.",
 	"main": [
@@ -39,7 +39,7 @@
 		"cropper"
 	],
 	"license": "MIT",
-	"homepage": "https://myukselen.github.io/ui-cropper/",
+	"homepage": "https://github.com/tknkrtl/ui-cropper",
 	"ignore": [
 		"node_modules",
 		"bower_components",
